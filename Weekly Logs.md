@@ -1,0 +1,89 @@
+# Weekly Log 3
+
+- 2025-06-23 to 2025-06-29
+
+## Accomplished
+
+- DB: Created SQL view `ticket_with_event_details` to support ticket lookup
+- BE: Created edge function `manage-tickets`, initially to test connection to Google Wallet API
+- FE: Adjusted the grid layout in **Event details page**
+- Attemped to implement Google Wallet integration
+
+## Un-Accomplished
+
+- FE: Implement search and filter of events
+- Implement lab member authentication and Create event page
+- Survey for better event registration form
+- Brainstorm and survey for Supabase RBAC
+
+## Difficulties
+
+- Google is not consistent at all in its documentations, and specifies a lot of different libraries and techniques to do non-relevant things.
+- The Google Wallet API is almost alien compared to the rest of GCP.
+- No comprehensive tool to preview Google Wallet pass class/object; Google pass builder is simply not helpful
+- Source code to interface with Google Wallet API has been messy
+- To professionally debug Supabase edge functions, I must deploy a local Supabase instance and enable devTool mode. This turned out to be extremely resource consuming: >5 GB of Docker images, 11 containers, laptop overheat intensely
+
+## Plan for next week
+
+-
+
+# Weekly Log 2
+
+- 2025-06-16 to 2025-06-22
+
+## Accomplished
+
+- Git: Rebase all commits.
+- DB: Created SQL function `create_event_tickets`.
+- DB: Created SQL view `upcoming_events`.
+- BE: Removed edge function `process-participation` in favour of direct INSERT query in FE via the client library.
+- BE: Created edge function `get-ticket` to lookup an event ticket.
+- FE: Add embedded Google Map into **Event details page**.
+- FE: Created **Ticket lookup page** with ticket details, "Add to Google Wallet" button.
+
+## Un-Accomplished
+
+- FE: Use `upcoming_events` SQL view in Event list page
+- FE: Implement search and filter of events
+- Implement Google Wallet integration
+- Implement lab member authentication and Create event page
+
+## Difficulties
+
+- Embedded Google Map is hardcoded on one location (the Swinburne HCMC campus), and there is currently no easy way to change it based on event location.
+- Role-based Access Control in Supabase (e.g. via RLS) does not apply principle of least privilege.
+- Git Rebase caused all previous commits to reset their timestamps to 20/June.
+
+## Plan for next week
+
+- Survey for better event registration form
+- Brainstorm and survey for Supabase RBAC
+
+# Weekly Log 1
+
+- 2025-06-09 to 2025-06-15
+
+## Accomplished
+
+- DB: Created SQL table `community_events`.
+- DB: Created SQL table `event_tickets`.
+- BE: Created edge function `process-participation` to handle user registration.
+- FE: Added Supabase client library.
+- FE: Created **Event list page** with multiple, paginated event cards.
+- FE: Created **Event details page** with event details presented in a grid layout.
+
+## Un-Accomplished
+
+- Git: Write commit messages in the Conventional Commits format.
+- FE: Test user registration of event
+
+## Difficulties
+
+- With already 20 commits in the remote repository, applying Conventional Commits require Git rebasing and force-pushing.
+- It is unofficialised what data to require from user registering for events => Use fields from Google Forms but will change
+
+## Plan for next week
+
+- FE: Add a page to lookup event tickets after the user has registered
+- Rebase anyway to apply Conventional Commits

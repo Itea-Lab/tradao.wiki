@@ -1,1 +1,4 @@
-Welcome to the tradao-emp wiki!
+# TradaoEMP Documentation
+
+- [Design assumptions](./assumptions.md)
+- [Entity relationship](./entity-relationship.md)
