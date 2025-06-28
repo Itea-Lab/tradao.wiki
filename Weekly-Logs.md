@@ -1,36 +1,37 @@
 # Weekly Log 3
 
-- 2025-06-23 to 2025-06-29
+> 2025-06-23 to 2025-06-29
 
 ## Accomplished
 
 - DB: Created SQL view `ticket_with_event_details` to support ticket lookup
-- BE: Created edge function `manage-tickets`, initially to test connection to Google Wallet API
+- BE: Created edge function `manage-tickets` to test connection to Google Wallet API
 - FE: Adjusted the grid layout in **Event details page**
+- FE: Implement search and filter of events
 - Attemped to implement Google Wallet integration
 
 ## Un-Accomplished
 
-- FE: Implement search and filter of events
-- Implement lab member authentication and Create event page
-- Survey for better event registration form
-- Brainstorm and survey for Supabase RBAC
+- Implement lab member authentication and **Create event** page.
+- Survey for better event registration form.
+- Brainstorm and survey for Supabase RBAC.
 
 ## Difficulties
 
 - Google is not consistent at all in its documentations, and specifies a lot of different libraries and techniques to do non-relevant things.
 - The Google Wallet API is almost alien compared to the rest of GCP.
-- No comprehensive tool to preview Google Wallet pass class/object; Google pass builder is simply not helpful
-- Source code to interface with Google Wallet API has been messy
-- To professionally debug Supabase edge functions, I must deploy a local Supabase instance and enable devTool mode. This turned out to be extremely resource consuming: >5 GB of Docker images, 11 containers, laptop overheat intensely
+- No comprehensive tool to preview Google Wallet pass class/object; Google pass builder is simply not helpful.
+- Source code to interface with Google Wallet API has been messy.
+- To professionally debug Supabase edge functions, I must deploy a local Supabase instance and enable devTool mode. This turned out to be extremely resource consuming: >5 GB of Docker images, 11 containers, laptop overheat intensely.
 
 ## Plan for next week
 
--
+- Ask prioritised stakeholders for suggestions to event registration process.
+- Finish event registration process with Add to Google Wallet functionality
 
 # Weekly Log 2
 
-- 2025-06-16 to 2025-06-22
+> 2025-06-16 to 2025-06-22
 
 ## Accomplished
 
@@ -62,7 +63,7 @@
 
 # Weekly Log 1
 
-- 2025-06-09 to 2025-06-15
+> 2025-06-09 to 2025-06-15
 
 ## Accomplished
 
