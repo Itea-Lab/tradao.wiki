@@ -1,4 +1,4 @@
-# Functionalities Checklist
+# Software Functionality Checklist
 
 ## Frontend (SvelteKit)
 
@@ -19,9 +19,9 @@
     - Display thumbnail image
     - Register button to Event details page
   - [x] Pagination: 5 events per "page"
-  - [ ] Search by title
-  - [ ] Search by description
-  - [ ] Filter by category
+  - [x] Search by title
+  - [x] Search by description
+  - [x] Filter by category
   - [ ] Filter by start date
   - Responsive:
     - [x] `EventCard` component to vertical flexbox layout on mobile
@@ -39,25 +39,33 @@
   - [x] Display host name and email
   - [x] Display description
   - Registration form:
-    - [ ]
+    - Full name
+    - Email address
+    - Academic year
+    - Field of study
+    - Major
+    - Confirmation
   - Responsive:
     - [x] Grid layout to vertical flexbox layout on mobile
 
 ## Backend (Supabase)
 
-- `process-participation` edge function:
-  - [x] Receive a JSON registration form submission
-  - [x] Insert to `event_tickets` table, get generated ID
+- `get-ticket` edge function:
+  - [x] Input ticket ID via query parameter
+    - 400 if input is missing
+  - [x] Use `ticket_with_event_details` SQL view to lookup the required ticket
+    - 500 if an error occured
+    - 404 if returned no result
   - [ ] Google Wallet API: POST pass class if not exist
   - [ ] Prepare a pass object
   - [ ] Google Wallet API: POST pass object, get object ID
   - [ ] Prepare and sign a JWT
-  - [ ] Return a JSON response with the pass URL.
-  - Status codes
-    - 200 if all successful
-    - 400 if cannot insert => Imply missing required data
-    - 405 if request method is not POST
-    - 500 catch-all => Imply server error
+  - Return JSON object
+    - [x] `ticket`
+    - [x] `event`
+    - [ ] `saveURL`
+- `manage-tickets` edge function:
+  - [x] GET => Return event tickets uploaded to Google Wallet
 - `login` edge function: unplanned
 
 ## Database (Supabase)
@@ -70,5 +78,6 @@
   - [x] Definition
   - [x] Row-level security
 - [x] `upcoming_events` SQL view
+- [x] `ticket_with_event_details` SQL view
 - [ ] `create_event` SQL function
-- [x] `create_ticket` SQL function
+- [x] `create_event_ticket` SQL function
