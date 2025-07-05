@@ -1,3 +1,30 @@
+# Weekly Log 4
+
+> 2025-06-30 to 2025-07-06
+
+## Accomplished
+
+- Moved high-level documentations to tradao-emp.wiki repository
+- Added some JSDoc documentation to frontend and edge function code
+- Completed Google Wallet ticket design in JSON format
+- BE: Added `@googleapis/walletobjects` library to support Google Wallet integration
+- BE: Added guards to ensure environment variables are present
+- BE: Made some code refactoring
+
+## Un-Accomplished
+
+- Test Google Wallet ticket design
+- Ask prioritised stakeholders for suggestions to event registration process.
+
+## Difficulties
+
+- I have been spending most of this week hanging out in Melbourne, so not a lot of progress is made
+- It gets a bit difficult and risky to test Google Wallet integration.
+
+## Plan for next week
+
+- 
+
 # Weekly Log 3
 
 > 2025-06-23 to 2025-06-29
