@@ -56,14 +56,14 @@
   - [x] Use `ticket_with_event_details` SQL view to lookup the required ticket
     - 500 if an error occured
     - 404 if returned no result
-  - [ ] Google Wallet API: POST pass class if not exist
-  - [ ] Prepare a pass object
-  - [ ] Google Wallet API: POST pass object, get object ID
-  - [ ] Prepare and sign a JWT
+  - [x] Google Wallet API: POST pass class if not exist
+  - [x] Prepare a pass object
+  - [x] Google Wallet API: POST pass object, get object ID
+  - [x] Prepare and sign a JWT
   - Return JSON object
     - [x] `ticket`
     - [x] `event`
-    - [ ] `saveURL`
+    - [x] `saveURL`
 - `manage-tickets` edge function:
   - [x] GET => Return event tickets uploaded to Google Wallet
 - `login` edge function: unplanned
