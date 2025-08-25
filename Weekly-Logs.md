@@ -1,3 +1,44 @@
+# Weekly Log 12
+
+> 2025-08-25 to 2025-08-31
+
+## Accomplished
+
+- 
+
+## Un-Accomplished
+
+- 
+
+## Difficulties
+
+- 
+
+## Plan for next week
+
+- 
+
+# Weekly Log 5 to 11
+
+> 2025-07-07 to 2025-08-24
+
+(no activity documented)
+
+## Difficulties
+
+- I have been busy with:
+  - Hanging out in Melbourne
+  - Working on a conference paper for CCIOT 2025 about Elixir-based edge server
+  - Going back to Vietnam and experiencing reverse culture shock
+  - Joining Experience Day in August
+  - Working on another conference paper about Elixir-based MPC
+  - Preparing and joining Conception Day 2025
+  - Joining Orientation Day 2025
+
+## Plan for next week
+
+- Continue having this project of lower priority than the conference paper
+
 # Weekly Log 4
 
 > 2025-06-30 to 2025-07-06
