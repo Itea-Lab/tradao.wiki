@@ -18,6 +18,28 @@
 
 - 
 
+# Weekly Log 12
+
+> 2025-08-25 to 2025-08-31
+
+## Accomplished
+
+- Fix testrun issue: Registration form placed in less focused position in Event details page
+- Fix testrun issue: Registration form submit button risks being triggered multiple times
+
+## Un-Accomplished
+
+- Fix testrun issue: Event list page glitches after using pagination and then search/filter
+
+## Difficulties
+
+- With lots of other things to do, I find it difficult to focus on writing detailed Weekly Logs and other documentation
+- Supabase edge functions turned out to be hard to maintain: they require a separate runtime, I have to install the same client library again, they may suffer from cold starts, I either need Docker to build them or copy-paste or edit directly on the web IDE.
+
+## Plan for next week
+
+- Convert Supabase edge functions to SvelteKit server-side endpoints
+
 # Weekly Log 5 to 11
 
 > 2025-07-07 to 2025-08-24
