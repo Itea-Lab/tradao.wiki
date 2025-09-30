@@ -1,22 +1,14 @@
-# Weekly Log 12
+# Weekly Log 13
 
-> 2025-08-25 to 2025-08-31
+> 2025-09-01 to 2025-09-07
 
 ## Accomplished
 
-- 
-
-## Un-Accomplished
-
-- 
+- Begin a new implementation using Deno Fresh: Preact, Tailwind, full-stack server-side
 
 ## Difficulties
 
-- 
-
-## Plan for next week
-
-- 
+- Both Cloudflare Pages and Cloudflare Workers gets difficult when trying to implement server-side features that depend on Node.js libraries => Move to Deno Fresh and use Deno Deploy
 
 # Weekly Log 12
 
