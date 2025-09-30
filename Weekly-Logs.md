@@ -1,3 +1,35 @@
+# Weekly Log 14 to 16
+
+> 2025-09-08 to 2025-09-28
+
+## Accomplished
+
+- Add POST endpoint to create event.
+- Add Create new event page.
+- Add GET endpoint to lookup ticket by ID.
+- Add Check ticket page.
+  - Learned and practiced how to add webcam view to a webpage.
+  - Learned and practiced how to use the jsQR library.
+  - Practiced ticket lookup with debounce support.
+- Replace own validation code with yup library.
+  - This makes data validation more consistent and well-supported.
+
+## Un-Accomplished
+
+- Implement admin/manager login
+- Complete event creation page
+
+## Difficulties
+
+- Just completed three large assignments in the past weeks, expected to complete 2-3 more in the next weeks
+- I don't know jack about Supabase Auth (or modern auth in general) => gotta learn
+- It took me longer than expected to learn how to use the yup library
+
+## Plan for next week
+
+- Get the data validation done
+- Finally implement secure admin/manager login
+
 # Weekly Log 13
 
 > 2025-09-01 to 2025-09-07
@@ -9,6 +41,7 @@
 ## Difficulties
 
 - Both Cloudflare Pages and Cloudflare Workers gets difficult when trying to implement server-side features that depend on Node.js libraries => Move to Deno Fresh and use Deno Deploy
+- Turned out Deno Deploy has a separate issue with server-side features => Temporarily use Supabase edge function for interacting with Google Wallet
 
 # Weekly Log 12
 
