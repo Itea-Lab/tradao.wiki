@@ -1,3 +1,52 @@
+# Weekly Log 18
+
+> 2025-10-06 to 2025-10-12
+
+## Accomplished
+
+- Refactor `Navbar` component to receive menu items as props.
+- Replace React-style `useState()` with Preact-style `useSignal()`.
+- Begin integration with Google OAuth.
+- Edge Functions: Update WalletObjects and Jose libraries.
+- 
+
+## Un-Accomplished
+
+- 
+
+## Difficulties
+
+- 
+
+## Plan for next week
+
+- 
+
+# Weekly Log 17
+
+> 2025-09-29 to 2025-10-05
+
+## Accomplished
+
+- Migrate to Fresh 2.1.1.
+- Change to new domain `tradao.turitoyuenan.deno.net`.
+- Proceed with client to implement Sign in with Google.
+
+## Un-Accomplished
+
+- Sign in with Google functionality
+- ITea Lab style for Google Wallet Pass
+
+## Difficulties
+
+- I am not familiar with implementing SSO/OAuth.
+- The domain change was caused by unsolvable Deno Deploy errors.
+
+## Plan for next week
+
+- Use a manual script to update Google Wallet pass class
+- Follow Supabase's tutorial to implement Login with Google
+
 # Weekly Log 14 to 16
 
 > 2025-09-08 to 2025-09-28
