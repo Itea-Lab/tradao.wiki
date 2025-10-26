@@ -1,3 +1,25 @@
+# Weekly Log 19 to 20
+
+> 2025-10-13 to 2025-10-26
+
+## Accomplished
+
+(no activity documented)
+
+## Un-Accomplished
+
+- Complete Sign in with Google functionality.
+- Write comprehensive documentation for outside collaboration.
+
+## Difficulties
+
+- Recently, it has become nearly impossible for me to work on this project, due to an immense amount of university assignment. Having overloaded this semester, I expected this to happen.
+- I wonder if I had made the right choice with choosing the Fresh framework. While its island architecture and React-based syntax has been beneficial, I doubt the support, stability, and flexibility of it.
+  - The new version came a few weeks ago, making so much changes that the old documentation is completely out-of-date (along with most tutorial blog posts) and the new documentation is incomplete.
+  - It has limited deployment choices (Deno Deploy so far).
+  - The original task of unifying the backend has been lost. Google Wallet integration still runs on Supabase edge function.
+  - Because of this, I may consider changing the framework in the near future.
+
 # Weekly Log 18
 
 > 2025-10-06 to 2025-10-12
@@ -8,19 +30,6 @@
 - Replace React-style `useState()` with Preact-style `useSignal()`.
 - Begin integration with Google OAuth.
 - Edge Functions: Update WalletObjects and Jose libraries.
-- 
-
-## Un-Accomplished
-
-- 
-
-## Difficulties
-
-- 
-
-## Plan for next week
-
-- 
 
 # Weekly Log 17
 
