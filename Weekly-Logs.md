@@ -1,3 +1,39 @@
+# Weekly Log 24 to 25
+
+> 2025-11-17 to 2025-11-30
+
+## Accomplished
+
+- Complete and submit COS30017 Assignment 3, using the presented idea of an Android application.
+  - The application is called Dajtradao, and provides a Swinburne-HCM-wide solution for event organisation and registration. 
+  - Due to time constraints, not all features were implemented.
+  - The application demonstrated the potential for a mobile app solution, with QR code generation and scanning on one app.
+  - Google Wallet integration was not successful due to insufficient knowledge on adding credentials into the app.
+- Fall Semester ends by the 30th, after which the project can resume normal operation.
+
+## Plan for next week
+
+- Reimplement the application using SvelteKit and BeerCSS.
+- Add feature to persist check-in status for event participants.
+
+# Weekly Log 23
+
+> 2025-11-10 to 2025-11-16
+
+## Accomplished
+
+- Discuss with client (Sr. Bao), consolidating the event creation flow to begin with uploading of event image to Supabase Storage with generated ID, then insert the event data, all with data validation throughout.
+
+# Weekly Log 21 to 22
+
+> 2025-10-27 to 2025-11-09
+
+## Accomplished
+
+- Present a Tradao-based Android application idea to Mr. Hoang Nguyen for COS30017 Assignment 3 topic.
+- Plan for an assignment-scoped Android application accommodating all events in the Swinburne HCM campus.
+- Discuss with clients (Sr. Thinh and Sr. Bao), concluding on displaying past events on the event browse page and disabling event registering on these events.
+
 # Weekly Log 19 to 20
 
 > 2025-10-13 to 2025-10-26
