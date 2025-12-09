@@ -1,3 +1,34 @@
+# Weekly Log 26
+
+> 2025-12-01 to 2025-12-07
+
+## Accomplished
+
+- Add CORS and Trailing Slashes middlewares.
+- Centralise all prop types for better code management.
+- Fix library conflict errors by sourcing all dependencies from NPM.
+- Renew test suite with BDD library, add automated code coverage report.
+- Migrate web application UI to use BeerCSS framework, which implements a Material 3 design.
+
+## Un-Accomplished
+
+- Fix weird error that prevent non-logged-in users from being redirected to login page.
+- Actually, fix any login error at all because frontend auth is a mess right now.
+- Add page for event CRUD.
+- Update ticket scan page.
+
+## Difficulties
+
+- It is hard to pinpoint the system architecture to follow a three-tier or microservice pattern, as the application makes use of both PostgREST and edge functions. This can introduce significant performance challenges when scaling up.
+- It has been difficult to determine the proper use cases and branding due to lack of communication. I have made the mistake of not properly discussing with all stakeholders the direction of Tradao, as available for ITea Lab only or all clubs at Swinburne HCMC.
+
+## Plan for next week
+
+- Simplify and properly document system architecture.
+- Devise brief roadmap and send to ITea Lab client for review.
+- Complete documentation on GitHub Wiki to aid potential collaboration.
+- Update ticket scan page.
+
 # Weekly Log 24 to 25
 
 > 2025-11-17 to 2025-11-30
