@@ -1,3 +1,62 @@
+# Weekly Log 29
+
+> 2025-12-22 to 2025-12-28
+
+## Accomplished
+
+- 
+
+## Un-Accomplished
+
+- 
+
+## Difficulties
+
+- 
+
+## Plan for next week
+
+- 
+
+# Weekly Log 28
+
+> 2025-12-15 to 2025-12-21
+
+## Accomplished
+
+- 
+
+## Un-Accomplished
+
+- 
+
+## Difficulties
+
+- 
+
+## Plan for next week
+
+- 
+
+# Weekly Log 27
+
+> 2025-12-08 to 2025-12-14
+
+## Accomplished
+
+- Monday 08: Attempt to rewrite using Vue => Fail
+- Friday 12: Rewrite in SvelteKit
+- Friday 12: Successfully ditch Edge Function needed for Google Wallet Integration
+- Friday 12: Successfully deploy to Cloudflare Workers and ditch Deno Deploy.
+
+## Un-Accomplished
+
+- Everything else
+
+## Plan for next week
+
+- Everything else
+
 # Weekly Log 26
 
 > 2025-12-01 to 2025-12-07
