@@ -1,42 +1,30 @@
-# Weekly Log 29
+# Weekly Log 28 to 30
 
-> 2025-12-22 to 2025-12-28
-
-## Accomplished
-
-- 
-
-## Un-Accomplished
-
-- 
-
-## Difficulties
-
-- 
-
-## Plan for next week
-
-- 
-
-# Weekly Log 28
-
-> 2025-12-15 to 2025-12-21
+> 2025-12-15 to 2026-01-04
 
 ## Accomplished
 
-- 
+- Tuesday 16: Add support for Open Graph and Twitter Cards (not like they are any useful).
+- Tuesday 16: Adjust UI for event creation/editing form.
+- Thursday 18: Update database schema to replace enum types with lookup tables. These will make it easier for admins to configure.
+- Thursday 18: Fixed my skill issue from not knowing how to do join using the client library.
+- Sunday 21 - Tuesday 23: Write documentation (still not complete).
+- Wednesday 24: Debug and fix event CRUD (in Manage event page).
 
 ## Un-Accomplished
 
-- 
+- Finish documentation
 
 ## Difficulties
 
-- 
+- 😔 (I can only be disappointed in myself) less than 40% of the time in three weeks were spent to Tradao.
+- It is difficult to evaluate the current state and readiness of the app, without proper communication with client.
 
 ## Plan for next week
 
-- 
+- Get the documentation done to pass the project to clients and potential collaborators.
+- Open for Beta test with minimum viable features.
+- Transfer to ITea Lab GitHub organisation.
 
 # Weekly Log 27
 
